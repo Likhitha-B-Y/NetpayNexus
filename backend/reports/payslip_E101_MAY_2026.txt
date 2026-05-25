@@ -1,0 +1,29 @@
+========================================================
+                 NETPAY NEXUS PAYSLIP                   
+========================================================
+Month: MAY_2026
+
+EMPLOYEE DETAILS:
+-----------------
+ID:           E101
+Name:         John Doe
+Department:   IT
+Country:      USA
+
+ATTENDANCE:
+-----------
+Total Days:   22
+Days Present: 1
+
+SALARY BREAKDOWN (Base: INR | Target: INR at 1):
+--------------------------------------------------------
+Basic Salary: 50000.00 INR
+Bonus:        2000.00 INR
+Gross Salary: 52000.00 INR
+Tax Deducted: 548.96 INR
+Absence Ded.: 47727.27 INR
+--------------------------------------------------------
+NET SALARY:   3723.77 INR
+========================================================
+   System Generated Document. No signature required.    
+========================================================

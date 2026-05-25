@@ -1,0 +1,3 @@
+A101|Admin User|admin123|Admin|Management|India|100000|5000
+E101|John Doe|emp123|Employee|IT|USA|50000|2000
+E102|ram|emp222|Employee|hr|India|40000|0
